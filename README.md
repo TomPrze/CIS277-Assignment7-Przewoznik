@@ -2,7 +2,8 @@
 Tomasz Przewoznik
 
 ## Design
-
+Merge sort is used for this assignment. Merge sort works by dividing the vector into smaller sections until each section contains only one record. It then compares and combines the smaller sections in the correct order until the entire vector is sorted.
+The program compares location names alphabetically in ascending order. If two locations have the same name, it compares their room IDs and places the smaller ID first.
 
 ## Predictions:
 
