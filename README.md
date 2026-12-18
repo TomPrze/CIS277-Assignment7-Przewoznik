@@ -60,12 +60,12 @@ python validate.py
 ### Student Tests
 student_tests.cpp contains the following tests for the merge sort:
 
-1. Main Example: Verified that the five example records are sorted by location and then by room ID.
-2. Empty Vector: Verified that sorting an empty vector works correctly.
-3. One Room: Verified that a vector containing one room remains unchanged.
-4. Sorted Input: Verified that an already sorted vector remains sorted.
-5. Reverse-sorted Input: Verified that records in reverse order are sorted correctly.
-6. Empty Name and ID = 0: Verified that an empty location name and an ID of 0 are handled correctly.
+1. Main Example: Checks if the five example records are sorted by location and then by room ID.
+2. Empty Vector: Checks if sorting an empty vector works correctly.
+3. One Room: Checks if a vector containing one room remains unchanged.
+4. Sorted Input: Checks if an already sorted vector remains sorted.
+5. Reverse-sorted Input: Checks if records in reverse order are sorted correctly.
+6. Empty Name and ID = 0: Checks if an empty location name and an ID of 0 are handled correctly.
 
 #### RESULTS:
 ```
@@ -95,7 +95,28 @@ Successfully ran ```python validate.py``` with no errors.
 
 ## Analysis Questions
 ### 1. 
+Left run: 
 
+(24, Computer Lab), (31, Library), (17, Tutoring)
+
+Right run: 
+
+(11, Cafeteria), (10, Library)
+
+The algorithm compares the first record in each run and selects the one that comes first alphabetically by location, using the ID when locations are the same.
+
+Comparisons:
+1. Computer Lab vs. Cafeteria: select (11, Cafeteria).
+2. Computer Lab vs. Library: select (24, Computer Lab).
+3. Library ID 31 vs. Library ID 10: select (10, Library).
+
+The right run is now empty, so the remaining records, (31, Library) and (17, Tutoring), are added to the merged run.
+
+Final merged run:
+
+(11, Cafeteria), (24, Computer Lab), (10, Library), (31, Library), (17, Tutoring).
+
+This preserves the ordering rule because each comparison selects the record that belongs first according to location and then numeric ID. Since both runs are already sorted, selecting the smaller front record keeps the merged run sorted.
 ### 2.
 
 ### 3.
