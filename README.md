@@ -7,7 +7,23 @@ Merge sort is used for this assignment. Merge sort works by dividing the vector 
 The program compares location names alphabetically in ascending order. If two locations have the same name, it compares their room IDs and places the smaller ID first.
 
 ## Predictions:
+# Before Sorting:
+| Input ID | Input Location |
+| 24 | Computer Lab |
+| 31 | Library |
+| 17 | Tutoring |
+| 10 | Library |
+| 11 | Cafeteria |
 
+# After Sorting:
+| Expected ID | Expected Location |
+| 11 | Cafeteria |
+| 24 | Computer Lab |
+| 10 | Library |
+| 31 | Library |
+| 17 | Tutoring |
+
+The locations are sorted alphabetically. When two locations have the same name, the smaller ID number is placed first.
 
 ## How to Compile
 A C++23-compatible compiler is required.
