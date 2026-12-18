@@ -58,7 +58,24 @@ python validate.py
 
 ## Tests and Results
 ### Student Tests
+student_tests.cpp contains the following tests for the merge sort:
 
+1. Main Example: Verified that the five example records are sorted by location and then by room ID.
+2. Empty Vector: Verified that sorting an empty vector works correctly.
+3. One Room: Verified that a vector containing one room remains unchanged.
+4. Sorted Input: Verified that an already sorted vector remains sorted.
+5. Reverse-sorted Input: Verified that records in reverse order are sorted correctly.
+6. Empty Name and ID = 0: Verified that an empty location name and an ID of 0 are handled correctly.
+
+#### RESULTS:
+```
+Test 1 passed: Assignment example
+Test 2 passed: Empty vector
+Test 3 passed: One room
+Test 4 passed: Already-sorted input
+Test 5 passed: Reverse-sorted input
+Test 6 passed: Empty name and ID zero
+```
 
 ## Analysis Questions
 ### 1. 
