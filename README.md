@@ -57,6 +57,24 @@ python validate.py
 ```
 
 ## Tests and Results
+### Main
+```
+Before Sort:
+24 | Computer Lab
+31 | Library
+17 | Tutoring
+10 | Library
+11 | Cafeteria
+
+After Sort:
+11 | Cafeteria
+24 | Computer Lab
+10 | Library
+31 | Library
+17 | Tutoring
+```
+The results of main.cpp are exactly as predicted.
+
 ### Student Tests
 student_tests.cpp contains the following tests for the merge sort:
 
