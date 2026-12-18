@@ -96,13 +96,13 @@ Successfully ran ```python validate.py``` with no errors.
 ## Analysis Questions
 ### 1. 
 Left run: 
-
+```
 (24, Computer Lab), (31, Library), (17, Tutoring)
-
+```
 Right run: 
-
+```
 (11, Cafeteria), (10, Library)
-
+```
 The algorithm compares the first record in each run and selects the one that comes first alphabetically by location, using the ID when locations are the same.
 
 Comparisons:
@@ -113,9 +113,9 @@ Comparisons:
 The right run is now empty, so the remaining records, (31, Library) and (17, Tutoring), are added to the merged run.
 
 Final merged run:
-
+```
 (11, Cafeteria), (24, Computer Lab), (10, Library), (31, Library), (17, Tutoring).
-
+```
 This preserves the ordering rule because each comparison selects the record that belongs first according to location and then numeric ID. Since both runs are already sorted, selecting the smaller front record keeps the merged run sorted.
 ### 2.
 
