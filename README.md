@@ -106,9 +106,9 @@ Right run:
 The algorithm compares the first record in each run and selects the one that comes first alphabetically by location, using the ID when locations are the same.
 
 Comparisons:
-1. Computer Lab vs. Cafeteria: select (11, Cafeteria).
-2. Computer Lab vs. Library: select (24, Computer Lab).
-3. Library ID 31 vs. Library ID 10: select (10, Library).
+1. (24, Computer Lab) vs (11, Cafeteria): **(11, Cafeteria)**
+2. (24, Computer Lab) vs. (31, Library): **(24, Computer Lab)**
+3. (31, Library) vs. (10, Library): **(10, Library)**
 
 The right run is now empty, so the remaining records, (31, Library) and (17, Tutoring), are added to the merged run.
 
