@@ -118,10 +118,11 @@ Final merged run:
 ```
 This preserves the ordering rule because each comparison selects the record that belongs first according to location and then numeric ID. Since both runs are already sorted, selecting the smaller front record keeps the merged run sorted.
 ### 2.
-
+A stable sort preserves the original order of records when their comparison keys are equal. If the records are sorted by location only, ID 31 would be before ID 10 because both records have the location "Library" and ID 31 appeared first. My merge sort implementation is stable when the complete comparison keys are equal. However, my program sorts by both location and ID, so the two Library records do not have equal comparison keys. ID 10 is placed before ID 31 because it has the smaller numeric ID.
 ### 3.
-
+The worst case time complexity is O(n log n). In my implementation, the record comparisons happen in the while(left < mid && right < last) loop inside mergeRange(), which calls orderCheck() to compare records. The extra storage is O(n) because the buffer vector can hold up to n records.
 ### 4.
-
+Looking up a room by ID is useful at a front desk because an employee can quickly find the room's location using its number. However, a directory printed in hash-bucket order would not be alphabetical, making it harder for visitors to find a location. Sorting the directory alphabetically makes it easier to browse.
 
 ## AI Use
+ChatGPT was used to help create the test code and for help with getting the test code to compile. In the mergeRange() function, it revealed to me that my code wasn't sorting the IDs properly when they were equal. It showed me that in order to correctly have them in the desired left first ordering, I had to change the if statement ```if(orderCheck(rooms[left], rooms[right]))``` and swap the left and right to make it ```if(orderCheck(rooms[right], rooms[left]))``` so that it would order identical ID numbers properly.
