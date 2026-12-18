@@ -76,6 +76,22 @@ Test 4 passed: Already-sorted input
 Test 5 passed: Reverse-sorted input
 Test 6 passed: Empty name and ID zero
 ```
+All student tests passed.
+
+### Public Tests
+```
+PASS  empty
+PASS  singleton
+PASS  two out of order
+PASS  campus directory
+PASS  same location, numeric IDs
+PASS  case, prefixes, and an empty location
+PASS  already sorted
+PASS  reverse sorted
+```
+
+### Validator
+Successfully ran ```python validate.py``` with no errors.
 
 ## Analysis Questions
 ### 1. 
